@@ -1,0 +1,27 @@
+                                 OLS Regression Results                                
+=======================================================================================
+Dep. Variable:     Mercedes-Benz Registrations   R-squared:                       0.898
+Model:                                     OLS   Adj. R-squared:                  0.872
+Method:                          Least Squares   F-statistic:                     35.03
+Date:                         Sat, 26 Dec 2026   Prob (F-statistic):            0.00408
+Time:                                 06:27:14   Log-Likelihood:                -51.895
+No. Observations:                            6   AIC:                             107.8
+Df Residuals:                                4   BIC:                             107.4
+Df Model:                                    1                                         
+Covariance Type:                     nonrobust                                         
+=====================================================================================================
+                                        coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------
+const                             -1.292e+04   6258.046     -2.064      0.108   -3.03e+04    4459.840
+Other Manufacturers Registrations     0.0713      0.012      5.919      0.004       0.038       0.105
+==============================================================================
+Omnibus:                          nan   Durbin-Watson:                   1.261
+Prob(Omnibus):                    nan   Jarque-Bera (JB):                0.654
+Skew:                           0.038   Prob(JB):                        0.721
+Kurtosis:                       1.384   Cond. No.                     4.71e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 4.71e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.

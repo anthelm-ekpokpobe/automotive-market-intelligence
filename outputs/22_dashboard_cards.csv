@@ -1,0 +1,16 @@
+Page,Metric,Unit,Recalculated,Power BI export,Status
+1,UK registrations,units,1170318,1170318,PASS
+1,Mercedes-Benz registrations,units,51833,51833,PASS
+1,Mercedes-Benz share,%,4.43,4.43,PASS
+1,Mercedes-Benz growth,%,5.82,5.82,PASS
+1,UK growth,%,9.83,9.83,PASS
+2,Mercedes-Benz registrations,units,51833,51833,PASS
+2,Mercedes-Benz share,%,4.43,4.43,PASS
+2,UK rank,rank,7,7,PASS
+2,Gap to BMW,units,-13125,-13125,PASS
+2,Growth gap vs six peers,pp,0.61,0.61,PASS
+3,Mercedes-Benz BEV registrations,units,11794,11794,PASS
+3,Mercedes-Benz BEV growth,%,16.65,16.65,PASS
+3,Mercedes-Benz share of UK BEVs,%,4.14,4.14,PASS
+3,BEV mix within Mercedes-Benz,%,22.75,22.75,PASS
+3,BEV mix within UK market,%,24.34,24.34,PASS

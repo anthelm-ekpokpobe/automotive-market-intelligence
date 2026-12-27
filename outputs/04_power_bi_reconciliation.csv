@@ -1,0 +1,4 @@
+Metric,Python Result,Power BI Result,Difference,Status
+UK Registrations,3241712.0,3241712.0,0.0,PASS
+Mercedes-Benz Registrations,143383.0,143383.0,0.0,PASS
+Mercedes-Benz Market Share (%),4.42,4.42,0.0,PASS

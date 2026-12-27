@@ -1,0 +1,10 @@
+build/
+data/*.csv
+*.pbix
+*.pbit
+.env
+.venv/
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store

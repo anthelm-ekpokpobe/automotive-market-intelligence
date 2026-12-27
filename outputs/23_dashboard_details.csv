@@ -1,0 +1,54 @@
+Page,Metric,Unit,Recalculated,Power BI export,Status
+1,Share movement,pp,-0.17,-0.17,PASS
+1,Growth gap vs UK,pp,-4.01,-4.01,PASS
+1,Q1 Mercedes-Benz growth,%,5.27,5.27,PASS
+1,Q1 UK growth,%,6.51,6.51,PASS
+1,Q2 Mercedes-Benz growth,%,6.54,6.54,PASS
+1,Q2 UK growth,%,13.98,13.98,PASS
+2,Active make labels,makes,146,146,PASS
+2,VOLKSWAGEN registrations,units,95003,95003,PASS
+2,VOLKSWAGEN share change,pp,-1.07,-1.07,PASS
+2,BMW registrations,units,64958,64958,PASS
+2,BMW share change,pp,-0.74,-0.74,PASS
+2,KIA registrations,units,62819,62819,PASS
+2,KIA share change,pp,-0.43,-0.43,PASS
+2,AUDI registrations,units,61184,61184,PASS
+2,AUDI share change,pp,0.06,0.06,PASS
+2,FORD registrations,units,58794,58794,PASS
+2,FORD share change,pp,-0.69,-0.69,PASS
+2,TOYOTA registrations,units,54887,54887,PASS
+2,TOYOTA share change,pp,-0.35,-0.35,PASS
+2,MERCEDES-BENZ registrations,units,51833,51833,PASS
+2,MERCEDES-BENZ share change,pp,-0.17,-0.17,PASS
+2,VAUXHALL registrations,units,49247,49247,PASS
+2,VAUXHALL share change,pp,-0.21,-0.21,PASS
+2,AUDI YoY,%,11.10,11.10,PASS
+2,MERCEDES-BENZ YoY,%,5.82,5.82,PASS
+2,BMW YoY,%,-3.10,-3.10,PASS
+3,BEV growth gap,pp,-9.96,-9.96,PASS
+3,BEV market share movement,pp,-0.35,-0.35,PASS
+3,Mercedes-Benz mix movement,pp,2.11,2.11,PASS
+3,UK mix movement,pp,3.23,3.23,PASS
+3,BEV mix gap,pp,-1.59,-1.59,PASS
+3,TESLA BEVs,units,27734,27734,PASS
+3,BYD BEVs,units,18294,18294,PASS
+3,KIA BEVs,units,18220,18220,PASS
+3,FORD BEVs,units,16703,16703,PASS
+3,VOLKSWAGEN BEVs,units,16480,16480,PASS
+3,MERCEDES-BENZ CLA CLASS registrations,units,11229,11229,PASS
+3,MERCEDES-BENZ A CLASS registrations,units,6741,6741,PASS
+3,MERCEDES-BENZ GLC CLASS registrations,units,6677,6677,PASS
+3,MERCEDES-BENZ GLA CLASS registrations,units,5321,5321,PASS
+3,MERCEDES-BENZ C CLASS registrations,units,2860,2860,PASS
+3,2025Q1 MB BEV mix,%,22.1,22.1,PASS
+3,2025Q1 UK BEV mix,%,20.3,20.3,PASS
+3,2025Q2 MB BEV mix,%,18.8,18.8,PASS
+3,2025Q2 UK BEV mix,%,22.2,22.2,PASS
+3,2025Q3 MB BEV mix,%,24.6,24.6,PASS
+3,2025Q3 UK BEV mix,%,22.7,22.7,PASS
+3,2025Q4 MB BEV mix,%,29.9,29.9,PASS
+3,2025Q4 UK BEV mix,%,27.1,27.1,PASS
+3,2026Q1 MB BEV mix,%,21.5,21.5,PASS
+3,2026Q1 UK BEV mix,%,21.8,21.8,PASS
+3,2026Q2 MB BEV mix,%,24.3,24.3,PASS
+3,2026Q2 UK BEV mix,%,27.3,27.3,PASS

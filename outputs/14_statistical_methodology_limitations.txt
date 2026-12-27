@@ -1,0 +1,11 @@
+METHODOLOGICAL LIMITATIONS
+==========================
+
+1. The dataset contains only six quarterly observations.
+2. Regression and correlation are exploratory and do not establish causation.
+3. Seasonal effects cannot be reliably isolated with the available history.
+4. Regression excludes Mercedes-Benz registrations from the explanatory market variable to reduce mechanical part-whole correlation.
+5. Statistical significance should be interpreted cautiously because of the small sample size.
+6. Results should not be used as validated forecasts.
+7. Competitive volatility covers the 15 largest manufacturers by H1 2026 registrations.
+8. Spearman correlation is descriptive. The p-value is omitted.
